@@ -1,0 +1,140 @@
+.sidebar {
+  width: 260px;
+  background: white;
+  padding: 25px 20px;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.logo h2 {
+  margin: 0;
+  color: #333;
+  font-size: 22px;
+}
+
+.logo p {
+  font-size: 12px;
+  color: #999;
+  margin: 5px 0 30px 0;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #666;
+  transition: all 0.3s ease;
+}
+
+.menu-item:hover {
+  background: #f0f4ff;
+  color: #333;
+}
+
+.menu-item.active {
+  background: #e6f0ff;
+  color: #2b8cee;
+  font-weight: 600;
+}
+
+.count-badge {
+  background: #2b8cee;
+  color: white;
+  border-radius: 12px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.tags-section {
+  margin-bottom: 30px;
+}
+
+.tags-section h4 {
+  margin: 0 0 12px 0;
+  font-size: 12px;
+  color: #999;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.tags {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tag {
+  padding: 8px 12px;
+  border: 1px solid #e0e0e0;
+  background: #f9f9f9;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #666;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.tag:hover {
+  background: #e6f0ff;
+  border-color: #2b8cee;
+  color: #2b8cee;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #e0e0e0;
+  margin-top: auto;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #2b8cee;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.user-status {
+  margin: 3px 0 0 0;
+  font-size: 11px;
+  color: #999;
+}
